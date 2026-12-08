@@ -140,6 +140,12 @@ function LoginPage() {
               Log in
             </Button>
 
+            <p className="text-right text-sm">
+              <Link to="/forgot-password" className="font-medium text-primary hover:underline">
+                Forgot Password?
+              </Link>
+            </p>
+
             <p className="text-center text-sm text-muted-foreground">
               New to ProjectConnect?{" "}
               <Link to="/register" className="font-medium text-primary hover:underline">

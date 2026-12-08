@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Complete real email-based password recovery with public request/reset pages, recovery-token validation, password checks, and return to login.
+
 - [ ] Fix the four selected public-read security findings; awaiting approval to make project browsing sign-in-only and limit membership details to authorized users.
 
 - [x] Add persistent light/dark mode without redesigning existing pages.
